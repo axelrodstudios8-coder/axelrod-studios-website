@@ -1,0 +1,50 @@
+.navBar {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 60px;
+    background-color: var(--navbar-background-color);
+    /* background-color: red; */
+}
+
+.navBar > div {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navBar > div:nth-child(1) {
+    /* background-color: red; */
+    font-size: 1.1rem;
+    font-family: var(--font-body);
+    font-weight: var(--weight-bold);
+    color: var(--main-text-color);
+}
+
+.navBar > div:nth-child(2) {
+    /* background-color: yellow; */
+    flex: 2;
+}
+
+.navBar > div:nth-child(2) > ul {
+    display: flex;
+    list-style-type: none;
+}
+
+.navBar > div:nth-child(2) > ul > li > a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--font-body);
+    font-weight: var(--weight-regular);
+    font-size: 1rem;
+    margin: 0 10px;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit; 
+}
+
+.navBar > div:nth-child(3) {
+    /* background-color: green; */
+}
