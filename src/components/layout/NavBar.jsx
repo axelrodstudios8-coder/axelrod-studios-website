@@ -8,21 +8,21 @@ function NavBar() {
     return (
         <div className="navBar">
             <div>
-                <h1>{t('name.title')}</h1>
+                <h1 className="textWordmark">{t('name.title')}</h1>
             </div>
             <div>
                 <ul>
                     <li>
-                        <a href="#work">{t('navBar.work')}</a>
+                        <a className="textNavigation" href="#work">{t('navBar.work')}</a>
                     </li>
                     <li>
-                        <a href="#services">{t('navBar.services')}</a>
+                        <a className="textNavigation" href="#services">{t('navBar.services')}</a>
                     </li>
                     <li>
-                        <a href="#about">{t('navBar.about')}</a>
+                        <a className="textNavigation" href="#about">{t('navBar.about')}</a>
                     </li>
                     <li>
-                        <a href="#contact">{t('navBar.contact')}</a>
+                        <a className="textNavigation" href="#contact">{t('navBar.contact')}</a>
                     </li>
                 </ul>
             </div>

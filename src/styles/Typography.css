@@ -25,4 +25,170 @@
   --size-label: 0.875rem;
   --size-caption: 0.75rem;
   --size-wordmark: 1.625rem;
+
+  /* Line heights from the typography specification */
+  --leading-display: 1.05;
+  --leading-h1: 1.1;
+  --leading-h2: 1.15;
+  --leading-h3: 1.2;
+  --leading-h4: 1.25;
+  --leading-h5: 1.3;
+  --leading-body-large: 1.5;
+  --leading-body: 1.5;
+  --leading-body-small: 1.5;
+  --leading-navigation: 1.4;
+  --leading-button: 1.25;
+  --leading-label: 1.4;
+  --leading-caption: 1.4;
+  --leading-wordmark: 1;
+
+  /* Letter spacing: percentage values expressed as em */
+  --tracking-display: -0.03em;
+  --tracking-h1: -0.03em;
+  --tracking-h2: -0.03em;
+  --tracking-h3: -0.02em;
+  --tracking-h4: -0.02em;
+  --tracking-h5: -0.01em;
+  --tracking-body-large: 0;
+  --tracking-body: 0;
+  --tracking-body-small: 0;
+  --tracking-navigation: 0;
+  --tracking-button: 0;
+  --tracking-label: 0.05em;
+  --tracking-caption: 0;
+  --tracking-wordmark: -0.05em;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --size-display: 4.25rem;
+    --size-h1: 4rem;
+    --size-h2: 3rem;
+    --size-h3: 1.875rem;
+    --size-h4: 1.875rem;
+    --size-h5: 1.25rem;
+    --size-body-large: 1.25rem;
+  }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --size-display: 3rem;
+    --size-h1: 2.75rem;
+    --size-h2: 2.25rem;
+    --size-h3: 1.5625rem;
+    --size-h4: 1.5625rem;
+    --size-h5: 1.125rem;
+    --size-body-large: 1.125rem;
+    --size-wordmark: 1.375rem;
+  }
+}
+
+/* Reusable semantic text styles */
+.textDisplay,
+.textH1,
+.textH2,
+.textH3,
+.textH4,
+.textH5 {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-semibold);
+}
+
+.textDisplay {
+  font-size: var(--size-display);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
+}
+
+.textH1 {
+  font-size: var(--size-h1);
+  line-height: var(--leading-h1);
+  letter-spacing: var(--tracking-h1);
+}
+
+.textH2 {
+  font-size: var(--size-h2);
+  line-height: var(--leading-h2);
+  letter-spacing: var(--tracking-h2);
+}
+
+.textH3 {
+  font-size: var(--size-h3);
+  line-height: var(--leading-h3);
+  letter-spacing: var(--tracking-h3);
+}
+
+.textH4 {
+  font-size: var(--size-h4);
+  line-height: var(--leading-h4);
+  letter-spacing: var(--tracking-h4);
+}
+
+.textH5 {
+  font-size: var(--size-h5);
+  line-height: var(--leading-h5);
+  letter-spacing: var(--tracking-h5);
+}
+
+.textBodyLarge,
+.textBody,
+.textBodySmall,
+.textNavigation,
+.textButton,
+.textLabel,
+.textCaption,
+.textWordmark {
+  font-family: var(--font-body);
+}
+
+.textBodyLarge {
+  font-size: var(--size-body-large);
+  line-height: var(--leading-body-large);
+  letter-spacing: var(--tracking-body-large);
+}
+
+.textBody {
+  font-size: var(--size-body);
+  line-height: var(--leading-body);
+  letter-spacing: var(--tracking-body);
+}
+
+.textBodySmall {
+  font-size: var(--size-body-small);
+  line-height: var(--leading-body-small);
+  letter-spacing: var(--tracking-body-small);
+}
+
+.textNavigation {
+  font-size: var(--size-navigation);
+  line-height: var(--leading-navigation);
+  letter-spacing: var(--tracking-navigation);
+}
+
+.textButton {
+  font-size: var(--size-button);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-button);
+  letter-spacing: var(--tracking-button);
+}
+
+.textLabel {
+  font-size: var(--size-label);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-label);
+  letter-spacing: var(--tracking-label);
+}
+
+.textCaption {
+  font-size: var(--size-caption);
+  line-height: var(--leading-caption);
+  letter-spacing: var(--tracking-caption);
+}
+
+.textWordmark {
+  font-size: var(--size-wordmark);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-wordmark);
+  letter-spacing: var(--tracking-wordmark);
 }

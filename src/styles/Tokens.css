@@ -1,6 +1,7 @@
 :root {
     --navbar-background-color: var(--cream);
     --button-background-color: var(--button-primary-color);
+    --white-background-color: var(--white)
 
     /* Text Colors */
     --main-text-color: var(--main-carbon-color);

@@ -1,14 +1,16 @@
 .button {
-    width: 80px;
+    width: 100px;
     height: 38px;
     background-color: var(--button-background-color);
     color: var(--button-text-color);
-    font-family: var(--font-body);
-    font-weight: var(--weight-medium);
-    font-size: 0.7rem;
     display: flex;
     justify-content: center;
     align-items: center;
     border-radius: 4px;
     cursor: pointer;
+}
+
+.heroButton {
+    width: 177px;
+    height: 47px;
 }

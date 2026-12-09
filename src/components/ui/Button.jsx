@@ -1,9 +1,9 @@
 import './Button.css'
 
-function Button({ text, onClick }) {
+function Button({ text, onClick, className = '' }) {
     return (
         <>
-            <div className="button" onClick={onClick}>
+            <div className={`button textButton ${className}`} onClick={onClick}>
                 {text}
             </div>
         </>

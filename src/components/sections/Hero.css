@@ -1,0 +1,43 @@
+.hero {
+    display: flex;
+    /* height: 687px; */
+    width: 100%;
+    background-color: var(--white-background-color);
+    border-bottom: 2px solid var(--section-divider-color);
+    box-sizing: border-box;
+}
+
+.hero > div {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 72px;
+}
+
+.hero > div:nth-child(1) {
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.hero > div:nth-child(1) > div:nth-child(1) {
+    flex: 3;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+}
+
+.hero > div:nth-child(1) > div:nth-child(2) {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    width: 100%;
+}
+
+.hero > div:nth-child(2) {
+    /* background-color: green; */
+}

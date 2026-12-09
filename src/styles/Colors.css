@@ -1,6 +1,8 @@
 :root {
     /* Screen Colors */
     --cream: #E5E3DF;
+    --white: #FFFFFF;
+    --section-divider-color: #e8e8e2;
 
     /* Text Colors */
     --main-carbon-color: #000000;
