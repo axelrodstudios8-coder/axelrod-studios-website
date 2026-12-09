@@ -16,6 +16,13 @@ const en = {
         subtitleOne: 'We design and build experiences',
         subtitleTwo: 'that look exceptionally and work beautifully.',
         heroButtonText: 'Explore our work'
+    },
+    workSection: {
+        boxOneCaption: 'Ideas made tangible.',
+        boxOneProject: 'Forma - Digital Commerce',
+        boxOneProjectSubtitle: 'Brand experience / E-commerce UI',
+        boxTwoProject: 'Orbit - Business platform',
+        boxTwoProjectSubtitle: 'Product design / Dashboard UI'
     }
 }
 
