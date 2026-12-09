@@ -1,16 +1,95 @@
 .work {
-    height: 650px;
+    height: 729px;
     width: 100%;
     display: flex;
-    justify-content: center;
-    align-items: center;
+    flex-direction: column;
+    /* justify-content: center;
+    align-items: center; */
     background-color: var(--white-background-color);
     border-bottom: 2px solid var(--section-divider-color);
 }
 
-.work > div {
+.work > div:nth-child(1) {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 150px;
+    padding-left: 72px;
+    background-color: red;
+}
+
+h1 {
+    font-family: var(--font-heading);
+    font-weight: var(--weight-semibold);
+    font-size: var(--size-h3);
+    letter-spacing: var(--tracking-h1)
+}
+
+.work > div:nth-child(2) {
+    flex: 3;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: yellow;
+}
+
+.work > div:nth-child(2) > div:nth-child(1) {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 100%;
+    padding: 0 72px;
+}
+
+.work > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) {
+    font-family: var(--font-heading);
+    font-weight: var(--weight-semibold);
+    font-size: var(--size-h4);
+    letter-spacing: var(--tracking-h1)
+}
+
+.work > div:nth-child(2) > div:nth-child(1) > div:nth-child(4) {
+    color: var(--text-slate-color);
+    align-items: flex-start;
+    font-family: var(--font-body);
+    font-weight: var(--weight-regular);
+    font-size: 0.875rem;
+    letter-spacing: var(--tracking-body)
+}
+
+.work > div:nth-child(2) > div:nth-child(2) {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 100%;
+    padding: 0 72px;
+}
+
+.work > div:nth-child(2) > div:nth-child(2) > div:nth-child(3) {
+    font-family: var(--font-heading);
+    font-weight: var(--weight-semibold);
+    font-size: var(--size-h4);
+    letter-spacing: var(--tracking-h1)
+}
+
+.work > div:nth-child(2) > div:nth-child(2) > div:nth-child(4) {
+    color: var(--text-slate-color);
+    align-items: flex-start;
+    font-family: var(--font-body);
+    font-weight: var(--weight-regular);
+    font-size: 0.875rem;
+    letter-spacing: var(--tracking-body)
+}
+
+/* .work > div:nth-child(1) {
     flex: 1;
     height: 100%;
+    width: 100%;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -22,62 +101,55 @@
 .work > div:nth-child(1) {
     background-color: yellow;
     align-items: flex-start;
-}
+} */
 
-.work > div:nth-child(1) > div:nth-child(4) {
-    /* flex: 1; */
-    /* width: 100%; */
-    /* background-color: red; */
+/* .work > div:nth-child(1) > div:nth-child(4) {
+    flex: 1;
+    width: 100%;
+    background-color: red; 
     align-items: flex-start;
     font-family: var(--font-heading);
     font-weight: var(--weight-semibold);
     font-size: var(--size-h4);
     letter-spacing: var(--tracking-h1)
-}
+} */
 
-.work > div:nth-child(1) > div:nth-child(5) {
-    /* flex: 1; */
-    /* width: 100%; */
-    /* background-color: green; */
+/* .work > div:nth-child(1) > div:nth-child(5) {
+    flex: 1;
+    width: 100%;
+    background-color: green;
     color: var(--text-slate-color);
     align-items: flex-start;
     font-family: var(--font-body);
     font-weight: var(--weight-regular);
     font-size: 0.875rem;
     letter-spacing: var(--tracking-body)
-}
+} */
 
-.work > div:nth-child(2) > div:nth-child(3) {
-    /* flex: 1; */
-    /* width: 100%; */
-    /* background-color: red; */
+/* .work > div:nth-child(2) > div:nth-child(3) {
+    flex: 1;
+    width: 100%;
+    background-color: red;
     align-items: flex-start;
     font-family: var(--font-heading);
     font-weight: var(--weight-semibold);
     font-size: var(--size-h4);
     letter-spacing: var(--tracking-h1)
-}
+} */
 
-.work > div:nth-child(2) > div:nth-child(4) {
-    /* flex: 1; */
-    /* width: 100%; */
-    /* background-color: green; */
+/* .work > div:nth-child(2) > div:nth-child(4) {
+    flex: 1;
+    width: 100%;
+    background-color: green;
     color: var(--text-slate-color);
     align-items: flex-start;
     font-family: var(--font-body);
     font-weight: var(--weight-regular);
     font-size: 0.875rem;
     letter-spacing: var(--tracking-body)
-}
+} */
 
-h1 {
-    font-family: var(--font-heading);
-    font-weight: var(--weight-semibold);
-    font-size: var(--size-h3);
-    letter-spacing: var(--tracking-h1)
-}
-
-.work > div:nth-child(2) {
-    /* background-color: green; */
+/* .work > div:nth-child(2) {
+    background-color: green;
     align-items: flex-start;
-}
+} */

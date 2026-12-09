@@ -10,16 +10,20 @@ function Work() {
         <div className='work'>
             <div>
                 <h1>{t('workSection.boxOneCaption')}</h1>
-                <img src={workOne} />
-                <br />
-                <div>{t('workSection.boxOneProject')}</div>
-                <div>{t('workSection.boxOneProjectSubtitle')}</div>
             </div>
             <div>
-                <img src={workTwo} />
-                <br />
-                <div>{t('workSection.boxTwoProject')}</div>
-                <div>{t('workSection.boxTwoProjectSubtitle')}</div>
+                <div>
+                    <img src={workOne} />
+                    <br />
+                    <div>{t('workSection.boxOneProject')}</div>
+                    <div>{t('workSection.boxOneProjectSubtitle')}</div>
+                </div>
+                <div>
+                    <img src={workTwo} />
+                    <br />
+                    <div>{t('workSection.boxTwoProject')}</div>
+                    <div>{t('workSection.boxTwoProjectSubtitle')}</div>
+                </div>
             </div>
         </div>
     )
