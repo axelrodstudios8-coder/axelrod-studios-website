@@ -1,0 +1,32 @@
+.studio {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 80px 72px;
+    background-color: var(--navbar-background-color);
+}
+
+h1 {
+    line-height: 1.5;
+    font-family: var(--font-heading);
+    font-weight: var(--weight-semibold);
+    font-size: var(--size-h3);
+    letter-spacing: var(--tracking-h1)
+}
+
+.studio > div:nth-child(3) {
+    font-family: var(--font-body);
+    font-weight: var(--weight-regular);
+    font-size: var(--size-body);
+    letter-spacing: 0;
+    color: var(--text-slate-color);
+}
+
+.studio > div:nth-child(4) {
+    font-family: var(--font-body);
+    font-weight: var(--weight-regular);
+    font-size: var(--size-body);
+    letter-spacing: 0;
+    color: var(--text-slate-color);
+}

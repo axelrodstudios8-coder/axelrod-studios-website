@@ -1,10 +1,12 @@
 import './Hero.css'
-import chromeSculpture from '../../assets/chromeSculpture.svg'
-import { useI18n } from '../../i18n/I18nContext'
-import Button from '../ui/Button';
+import chromeSculpture from '../../../assets/chromeSculpture.svg'
+import { useI18n } from '../../../i18n/I18nContext'
+import Button from '../../ui/Button';
+import { useNavigate } from 'react-router-dom';
 
 function Hero() {
     const { t } = useI18n();
+    const navigate = useNavigate()
 
     return (
         <div className='hero'>
@@ -23,7 +25,9 @@ function Hero() {
                         {t('heroSection.subtitleTwo')}
                     </div>
                     <br />
-                    <Button text={t('heroSection.heroButtonText')} onClick={() => {}} className='heroButton'/>
+                    <Button text={t('heroSection.heroButtonText')} onClick={() => 
+                        navigate('/work-screen')
+                    } className='heroButton'/>
                 </div>
             </div>
             <div>

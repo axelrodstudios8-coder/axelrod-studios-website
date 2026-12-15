@@ -1,0 +1,91 @@
+.service {
+    display: flex;
+    flex-direction: column;
+    /* height: 572px; */
+    width: 100%;
+    background-color: var(--navbar-background-color);
+    padding: 80px 72px;
+}
+
+h1 {
+    line-height: 1.5;
+    font-family: var(--font-heading);
+    font-weight: var(--weight-semibold);
+    font-size: var(--size-h3);
+    letter-spacing: var(--tracking-h1)
+}
+
+.service > div {
+    /* height: 198px; */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    /* background-color: red; */
+    margin-top: 20px;
+}
+
+.service > div > div:nth-child(1) {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    /* background-color: red; */
+}
+
+.service > div > div:nth-child(2) {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    /* background-color: yellow; */
+}
+
+.service > div > div:nth-child(3) {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    /* background-color: green; */
+}
+
+.section {
+    width: calc(100% - 50px);
+    border-top: 2px solid var(--text-slate-color);
+    margin: 10px 50px 20px 0;
+    margin-right: 50px;
+    box-sizing: border-box;
+}
+
+.title {
+    font-family: var(--font-heading);
+    font-weight: var(--weight-semibold);
+    font-size: var(--size-wordmark);
+    letter-spacing: var(--tracking-h1);
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-family: var(--font-body);
+    font-weight: var(--weight-regular);
+    font-size: var(--size-navigation);
+    letter-spacing: 0;
+    margin-bottom: 10px;
+    color: var(--text-slate-color);
+}
+
+.additionalSubtitle {
+    font-family: var(--font-body);
+    font-weight: var(--weight-regular);
+    font-size: var(--size-caption);
+    letter-spacing: 0;
+    /* margin-bottom: 10px; */
+    color: var(--button-background-color);
+}

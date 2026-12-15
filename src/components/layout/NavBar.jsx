@@ -13,16 +13,16 @@ function NavBar() {
             <div>
                 <ul>
                     <li>
-                        <a className="textNavigation" href="#work">{t('navBar.work')}</a>
+                        <a className="textNavigation" href="#workId">{t('navBar.work')}</a>
                     </li>
                     <li>
-                        <a className="textNavigation" href="#services">{t('navBar.services')}</a>
+                        <a className="textNavigation" href="#serviceId">{t('navBar.services')}</a>
                     </li>
                     <li>
-                        <a className="textNavigation" href="#about">{t('navBar.about')}</a>
+                        <a className="textNavigation" href="#serviceTwoId">{t('navBar.about')}</a>
                     </li>
                     <li>
-                        <a className="textNavigation" href="#contact">{t('navBar.contact')}</a>
+                        <a className="textNavigation" href="#collaborateId">{t('navBar.contact')}</a>
                     </li>
                 </ul>
             </div>

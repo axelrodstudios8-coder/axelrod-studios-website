@@ -1,0 +1,26 @@
+.exploreHeader {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 100%;
+    /* height: 250px; */
+    padding: 80px 72px;
+    background-color: var(--navbar-background-color);
+}
+
+.exploreHeader > div:nth-child(1) {
+    font-family: var(--font-heading);
+    font-weight: var(--weight-semibold);
+    font-size: var(--size-h1);
+    letter-spacing: 0;
+    color: var(--main-text-color);
+    margin-bottom: 24px;
+}
+
+.exploreHeader > div:nth-child(2) {
+    font-family: var(--font-body);
+    font-weight: var(--weight-regular);
+    font-size: var(--size-body-large);
+    letter-spacing: 0;
+    color: var(--text-slate-color);
+}

@@ -13,4 +13,7 @@
 .heroButton {
     width: 177px;
     height: 47px;
+    font-family: var(--font-body);
+    font-weight: var(--weight-medium);
+    font-size: var(--size-button);
 }
