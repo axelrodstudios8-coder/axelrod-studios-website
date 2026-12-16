@@ -1,0 +1,4 @@
+.aboutScreen {
+    display: flex;
+    flex-direction: column;
+}

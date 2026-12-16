@@ -2,7 +2,8 @@
     --navbar-background-color: var(--cream);
     --button-background-color: var(--button-primary-color);
     --white-background-color: var(--white);
-    --carbon-background-color: var(--main-carbon-color)
+    --carbon-background-color: var(--main-carbon-color);
+    --separator-background-color: var(--section-divider-color);
 
     /* Text Colors */
     --main-text-color: var(--main-carbon-color);

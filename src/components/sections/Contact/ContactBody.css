@@ -1,0 +1,40 @@
+.contactBody {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.contactBody > div:nth-child(1) {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 40px 72px;
+}
+
+.contactBody > div:nth-child(1) > div:nth-child(1) {
+    font-family: var(--font-heading);
+    font-weight: var(--weight-semibold);
+    font-size: var(--size-h3);
+    letter-spacing: 0;
+    color: var(--main-text-color);
+    margin-bottom: 20px;
+}
+
+.contactBody > div:nth-child(1) > div:nth-child(2) {
+    width: 450px;
+    font-family: var(--font-body);
+    font-weight: var(--weight-regular);
+    font-size: var(--size-navigation);
+    letter-spacing: 0;
+    color: var(--text-slate-color);
+    margin-bottom: 20px;
+}
+
+.contactBody > div:nth-child(2) {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 60px 72px;
+}

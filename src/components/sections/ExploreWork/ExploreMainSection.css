@@ -3,34 +3,34 @@
     flex-direction: column;
     justify-content: flex-start;
     /* padding: 80px 72px; */
+    padding: 60px 0;
     width: 100%;
     /* height: 400px; */
     background-color: var(--white-background-color);
 }
 
-.mainSectionHeader {
+/* .mainSectionHeader {
     flex: 1;
     display: flex;
     flex-direction: row;
     justify-content: flex-start;
     align-items: flex-end;
     width: 100%;
-    background-color: red;
 }
 
 .mainSectionHeader > div {
     font-family: var(--font-body);
     font-weight: var(--weight-regular);
-    font-size: var(--size-navigation);
+    font-size: var(--size-label );
     letter-spacing: 0;
     margin-right: 30px;
-    margin-bottom: 10px;
     color: var(--main-text-color);
+    cursor: pointer;
 }
 
 .mainSectionHeader > div:nth-child(1) {
     margin-left: 72px;
-}
+} */
 
 .mainSectionContent {
     flex: 4;

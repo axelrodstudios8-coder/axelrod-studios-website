@@ -1,0 +1,24 @@
+.mainSectionHeader {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-end;
+    width: 100%;
+    /* background-color: red; */
+}
+
+.mainSectionHeader > div {
+    font-family: var(--font-body);
+    font-weight: var(--weight-regular);
+    font-size: var(--size-label );
+    letter-spacing: 0;
+    margin-right: 30px;
+    /* margin-bottom: 10px; */
+    color: var(--main-text-color);
+    cursor: pointer;
+}
+
+.mainSectionHeader > div:nth-child(1) {
+    margin-left: 72px;
+}

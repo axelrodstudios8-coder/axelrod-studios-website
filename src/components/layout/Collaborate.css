@@ -29,13 +29,13 @@
 }
 
 .collaborate > div:nth-child(1) {
-    font-size: var(--size-display);
+    font-size: var(--size-h2);
     line-height: 0;
     letter-spacing: var(--tracking-display);
 }
 
 .collaborate > div:nth-child(2) {
-    font-size: var(--size-display);
+    font-size: var(--size-h2);
     line-height: var(--leading-display);
     letter-spacing: var(--tracking-display);
 }
