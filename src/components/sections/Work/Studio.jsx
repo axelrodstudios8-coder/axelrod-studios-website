@@ -1,15 +1,17 @@
 import './Studio.css'
 import { useI18n } from '../../../i18n/I18nContext'
+import { useReveal } from '../../../hooks/useReveal'
 
 function Studio() {
     const {t} = useI18n()
+    const { ref, isVisible } = useReveal()
 
     return (
-        <div className='studio'>
-            <h1>{t('studioSection.studioCaption')}</h1>
+        <div ref={ref} className={`studio reveal ${isVisible ? 'is-visible' : ''}`}>
+            <h1 className="reveal-item" style={{ '--item-delay': '60ms' }}>{t('studioSection.studioCaption')}</h1>
             <br/>
-            <div>{t('studioSection.studioTitleOne')}</div>
-            <div>{t('studioSection.studioTitleSecond')}</div>
+            <div className="reveal-item" style={{ '--item-delay': '180ms' }}>{t('studioSection.studioTitleOne')}</div>
+            <div className="reveal-item" style={{ '--item-delay': '260ms' }}>{t('studioSection.studioTitleSecond')}</div>
         </div>
     )
 }

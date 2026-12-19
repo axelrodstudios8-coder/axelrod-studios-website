@@ -1,27 +1,29 @@
 import './Service.css'
 import { useI18n } from '../../../i18n/I18nContext'
+import { useReveal } from '../../../hooks/useReveal'
 
 function Service() {
     const {t} = useI18n()
+    const { ref, isVisible } = useReveal()
 
     return (
-        <div id='serviceId' className='service'>
-            <h1 marginBottom='20px'>{t('serviceSection.serviceCaptionLineOne')}</h1>
-            <h1>{t('serviceSection.serviceCatpionLineTwo')}</h1>
+        <div ref={ref} id='serviceId' className={`service reveal ${isVisible ? 'is-visible' : ''}`}>
+            <h1 className="reveal-item" style={{ '--item-delay': '60ms' }}>{t('serviceSection.serviceCaptionLineOne')}</h1>
+            <h1 className="reveal-item" style={{ '--item-delay': '120ms' }}>{t('serviceSection.serviceCatpionLineTwo')}</h1>
             <div>
-                <div>
+                <div className="reveal-item" style={{ '--item-delay': '220ms' }}>
                     <div className='section'></div>
                     <div className='title'>{t('serviceSection.serviceOne')}</div>
                     <div className='subtitle'>{t('serviceSection.serviceOneSubtitle')}</div>
                     <div className='additionalSubtitle'>{t('serviceSection.servicesAdditionalOne')}</div>
                 </div>
-                <div>
+                <div className="reveal-item" style={{ '--item-delay': '320ms' }}>
                     <div className='section'></div>
                     <div className='title'>{t('serviceSection.serviceTwo')}</div>
                     <div className='subtitle'>{t('serviceSection.serviceTwoSubtitle')}</div>
                     <div className='additionalSubtitle'>{t('serviceSection.servicesAdditionalTwo')}</div>
                 </div>
-                <div>
+                <div className="reveal-item" style={{ '--item-delay': '420ms' }}>
                     <div className='section'></div>
                     <div className='title'>{t('serviceSection.serviceThree')}</div>
                     <div className='subtitle'>{t('serviceSection.serviceThreeSubtitle')}</div>
