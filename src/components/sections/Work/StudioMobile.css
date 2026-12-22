@@ -1,0 +1,13 @@
+@media (width < 768px) {
+    .studio {
+        padding: 24px;
+    }
+
+    h1 {
+        width: 60%;
+    }
+
+    .studio > div:nth-child(3) {
+        width: 60%;
+    }
+}

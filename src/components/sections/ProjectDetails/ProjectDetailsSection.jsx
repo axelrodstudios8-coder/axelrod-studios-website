@@ -1,4 +1,6 @@
 import './ProjectDetailsSection.css'
+import './ProjectDetailsSectionMobile.css'
+import './ProjectDetailsSectionTab.css'
 import { useI18n } from '../../../i18n/I18nContext'
 
 function ProjectDetailsSection({ image }) {

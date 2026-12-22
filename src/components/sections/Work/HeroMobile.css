@@ -1,0 +1,16 @@
+
+@media (width < 768px) {
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero > div {
+        padding: 24px;
+    }
+
+    .hero > div:nth-child(1) > div:nth-child(2) {
+        margin-top: 20px;
+    }
+}
+

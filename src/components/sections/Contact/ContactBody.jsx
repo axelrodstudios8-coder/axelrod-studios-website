@@ -1,4 +1,6 @@
 import './ContactBody.css'
+import './ContactBodyMobile.css'
+import './ContactBodyTab.css'
 import ContactCard from './ContactCard'
 import { useI18n } from '../../../i18n/I18nContext'
 

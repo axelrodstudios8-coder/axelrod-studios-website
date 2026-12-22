@@ -1,0 +1,23 @@
+@media (width < 768px) {
+    .projectDetailsIdea {
+        padding: 24px;
+    }
+
+    .projectDetailsIdea > div:nth-child(3) {
+        flex-direction: column;
+    }
+
+    .ideaCard {
+        margin-bottom: 20px;
+        width: 100%;
+        padding: 40px;
+    }
+
+    .ideaCardTitle {
+        font-size: var(--size-h4);
+    }
+
+    .ideaCardSubtitle {
+        font-size: var(--leading-h2);
+    }
+}

@@ -1,0 +1,19 @@
+@media (width < 768px) {
+    .footer {
+        padding: 2px;
+    }
+
+    .footer > div:nth-child(3) > .copyRightColumn {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .copyRightLine {
+        display: grid;
+        grid-template-columns: 1rem auto;
+        column-gap: 0.25rem;
+    }
+}

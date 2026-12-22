@@ -1,0 +1,29 @@
+@media (768px <= width < 1440px) {
+
+    .projectDetailsIdea > div:nth-child(1) {
+        font-size: var(--size-h2);
+    }
+
+    .projectDetailsIdea > div:nth-child(2) {
+        font-size: var(--size-body-large);
+    }
+
+    .projectDetailsIdea > div:nth-child(3) {
+        gap: 120px;
+    }
+
+    .ideaCard {
+        flex: 1 1 0;
+        min-width: 0;
+        margin-right: 0;
+        padding: 24px;
+    }
+
+    .ideaCardTitle {
+        font-size: var(--size-h4);
+    }
+
+    .aboutScreen .projectDetailsIdea > div:nth-child(3) > .ideaCard:last-child .ideaCardTitle {
+        overflow-wrap: anywhere;
+    }
+}

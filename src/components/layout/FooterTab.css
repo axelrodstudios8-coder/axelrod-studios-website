@@ -1,0 +1,9 @@
+@media (768px <= width < 1440px) {
+    .footer > div:nth-child(2) {
+        font-size: var(--leading-h1);
+    }
+
+    .footer > div:nth-child(3) {
+        font-size: var(--leading-display);
+    }
+}

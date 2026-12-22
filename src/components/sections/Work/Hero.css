@@ -1,3 +1,4 @@
+
 .hero {
     display: flex;
     /* height: 687px; */
@@ -39,5 +40,4 @@
 }
 
 .hero > div:nth-child(2) {
-    /* background-color: green; */
 }

@@ -1,0 +1,30 @@
+@media (width < 768px) {
+    .contact {
+        min-height: 100dvh;
+    }
+
+    .contactBody {
+        flex: 1;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
+        padding: 24px 20px;
+        box-sizing: border-box;
+    }
+
+    .contactBody > div:first-child {
+        width: 100%;
+        min-width: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .contactBody > div:first-child > div:nth-child(2) {
+        width: 100%;
+    }
+
+    .contactCard {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

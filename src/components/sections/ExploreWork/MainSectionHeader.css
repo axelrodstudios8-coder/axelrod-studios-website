@@ -22,3 +22,9 @@
 .mainSectionHeader > div:nth-child(1) {
     margin-left: 72px;
 }
+
+.underLine {
+    width: 100%;
+    border-top: 2px solid var(--text-slate-color);
+    margin-top: 10px;
+}

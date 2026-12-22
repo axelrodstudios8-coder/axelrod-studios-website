@@ -1,0 +1,40 @@
+@media (768px <= width < 1440px) {
+    .serviceTwo {
+        padding: 56px 40px;
+    }
+
+    h1 {
+        font-size: var(--size-h2);
+    }
+
+    .serviceTwo > div {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .serviceTwo > div {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .serviceTwo > div > div {
+        width: 100%;
+    }
+
+    .serviceTwo .sectionTwo {
+        width: 100%;
+        margin: 20px 0 20px;
+    }
+
+    .titleTwo {
+        font-size: var(--size-h4);
+    }
+
+    .subtitleTwo {
+        font-size: var(--size-body-large);
+    }
+
+    .additionalSubtitleTwo {
+        font-size: var(--size-body-large);
+    }
+}

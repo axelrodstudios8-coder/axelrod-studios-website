@@ -1,4 +1,6 @@
 import './Studio.css'
+import './StudioMobile.css'
+import './StudioTab.css'
 import { useI18n } from '../../../i18n/I18nContext'
 import { useReveal } from '../../../hooks/useReveal'
 

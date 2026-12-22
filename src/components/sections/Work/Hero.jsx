@@ -1,14 +1,18 @@
 import './Hero.css'
+import './HeroMobile.css'
+import './HeroTab.css'
 import chromeSculpture from '../../../assets/chromeSculpture.svg'
 import { useI18n } from '../../../i18n/I18nContext'
 import Button from '../../ui/Button';
 import { useNavigate } from 'react-router-dom';
 import { useReveal } from '../../../hooks/useReveal'
+import useScreenSize from '../../../hooks/useScreenSize'
 
 function Hero() {
     const { t } = useI18n();
     const navigate = useNavigate()
     const { ref, isVisible } = useReveal({ threshold: 0.12 })
+    const { isMobile } = useScreenSize()
 
     return (
         <div ref={ref} className={`hero reveal ${isVisible ? 'is-visible' : ''}`}>
@@ -33,7 +37,7 @@ function Hero() {
                 </div>
             </div>
             <div className="hero-art reveal-item" style={{ '--item-delay': '140ms' }}>
-                <img src={chromeSculpture} height={490} />
+                <img src={chromeSculpture} height={isMobile ? 240 : 490} />
             </div>
         </div>
     )

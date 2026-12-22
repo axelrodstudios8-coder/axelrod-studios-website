@@ -1,0 +1,62 @@
+@media (768px <= width < 1440px) {
+
+    .work {
+        padding: 56px 40px;
+    }
+
+     .work > div:nth-child(1) {
+        /* width: 80%; */
+        padding-left: 0;
+        /* background-color: red; */
+    }
+
+    /* .work > div:nth-child(1) > h1 {
+        font-size: var(--size-h2);
+    } */
+
+    .work > div:nth-child(2) {
+        flex-direction: column;
+        flex: 1;
+        justify-content: flex-start;
+        align-items: flex-start;
+        /* background-color: yellow; */
+    }
+
+    .work > div:nth-child(2) > div:nth-child(1) {
+        padding: 0;
+        margin: 20px 0;
+        /* background-color: red; */
+        width: 100%;
+    }
+
+    .work > div:nth-child(2) > div:nth-child(1) > img {
+        width: 100%;
+    }
+
+    .work > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) {
+        font-size: var(--size-h4);
+    }
+
+    .work > div:nth-child(2) > div:nth-child(1) > div:nth-child(4) {
+        font-size: var(--size-body-large);
+    }
+
+    .work > div:nth-child(2) > div:nth-child(2) {
+        padding: 0;
+        margin: 20px 0;
+        /* background-color: green; */
+        width: 100%;
+    }
+
+    .work > div:nth-child(2) > div:nth-child(2) > img {
+        width: 100%;
+    }
+
+    .work > div:nth-child(2) > div:nth-child(2) > div:nth-child(3) {
+        font-size: var(--size-h4);
+    }
+
+    .work > div:nth-child(2) > div:nth-child(2) > div:nth-child(4) {
+        font-size: var(--size-body-large);
+    }
+}

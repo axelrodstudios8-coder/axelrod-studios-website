@@ -1,0 +1,17 @@
+@media (width < 768px) {
+    .mainSectionHeader {
+        align-items: flex-start;
+        padding-inline: 24px;
+        box-sizing: border-box;
+    }
+
+    .mainSectionHeader > div:first-child {
+        margin-left: 0;
+    }
+    
+    .tab {
+        display: flex;
+        flex-direction: column;
+        /* background-color: red; */
+    }
+}

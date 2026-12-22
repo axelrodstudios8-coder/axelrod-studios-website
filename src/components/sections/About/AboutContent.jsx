@@ -1,4 +1,6 @@
 import './AboutContent.css'
+import './AboutContentMobile.css'
+import './AboutContentTab.css'
 import { useI18n } from '../../../i18n/I18nContext'
 import chromeSculpture from '../../../assets/chromeSculpture.svg'
 

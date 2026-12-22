@@ -1,4 +1,6 @@
 import './Services.css'
+import './ServicesMobile.css'
+import './ServicesTab.css'
 
 function ServicesCommonSection({ title, subtitle, textOne, textTwo, textThree, showBoxes = false, border = false }) {
 

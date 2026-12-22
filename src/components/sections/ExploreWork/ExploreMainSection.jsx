@@ -1,4 +1,6 @@
 import './ExploreMainSection.css'
+import './ExploreMainSectionMobile.css'
+import './ExploreMainSectionTab.css'
 // import { useI18n } from '../../../i18n/I18nContext'
 import Work from '../Work/Work'
 import MainSectionHeader from './MainSectionHeader'

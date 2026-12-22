@@ -1,4 +1,6 @@
 import './ExploreHeader.css'
+import './ExploreHeaderMobile.css'
+import './ExploreHeaderTab.css'
 
 function ExploreHeader({ title, titleLineTwo, subtitle }) {
 

@@ -20,6 +20,7 @@
 
 .footer > div:nth-child(2) {
     flex: 2;
+    
 }
 
 .footer > div:nth-child(2) > ul {
@@ -27,7 +28,7 @@
     list-style-type: none;
 }
 
-.footer > div:nth-child(2){
+.footer > div:nth-child(2) {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -38,7 +39,6 @@
     font-weight: var(--weight-regular);
     font-size: var(--size-navigation);
     color: var(--text-slate-color);
-
 }
 
 .footer > div:nth-child(3) {
@@ -47,5 +47,4 @@
     font-weight: var(--weight-regular);
     font-size: var(--size-caption);
     color: var(--text-slate-color);
-    /* background-color: green; */
 }

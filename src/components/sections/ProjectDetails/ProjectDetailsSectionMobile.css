@@ -1,0 +1,23 @@
+@media (width < 768px) {
+    .projectDetailsSections {
+        padding: 24px;
+    }
+
+    .projectDetailsSections > div:nth-child(1) > img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .projectDetailsSections > div:nth-child(1) {
+        padding: 0;
+        background-color: transparent;
+    }
+
+    .projectDetailsSections > div:nth-child(2) {
+        flex-direction: column;
+        padding: 0 35px;
+        margin: 20px 0;
+    }
+}

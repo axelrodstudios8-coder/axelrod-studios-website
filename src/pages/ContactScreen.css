@@ -1,4 +1,9 @@
 .contact {
     display: flex;
     flex-direction: column;
+    min-height: 100dvh;
+}
+
+.contactBody {
+    flex: 1;
 }

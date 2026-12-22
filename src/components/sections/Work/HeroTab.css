@@ -1,0 +1,37 @@
+
+@media (768px <= width < 1440px) {
+
+    .hero {
+        flex-direction: column;
+        /* padding: 56px 40px; */
+    }
+
+    .hero > div {
+        padding: 40px 56px;
+    }
+
+    .hero > div:nth-child(1) > div:nth-child(2) {
+        margin-top: 20px;
+    }
+
+    .hero > div:nth-child(2) {
+    }
+}
+
+/* @media (768px <= width <= 1024px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero > div {
+        padding: 40px 56px;
+    }
+
+    .hero > div:nth-child(1) > div:nth-child(2) {
+        margin-top: 20px;
+    }
+
+    .hero > div:nth-child(2) {
+        background-color: yellow;
+    }
+} */

@@ -1,4 +1,6 @@
 import './ServiceTwo.css'
+import './ServiceTwoMobile.css'
+import './ServiceTwoTab.css'
 import { useI18n } from '../../../i18n/I18nContext'
 import { useReveal } from '../../../hooks/useReveal'
 

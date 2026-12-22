@@ -1,0 +1,24 @@
+@media (width < 768px) {
+    .serviceTwo {
+        padding: 24px;
+    }
+
+    .serviceTwo > div {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .serviceTwo > div {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .serviceTwo > div > div {
+        width: 100%;
+    }
+
+    .serviceTwo .sectionTwo {
+        width: 100%;
+        margin: 20px 0 20px;
+    }
+}

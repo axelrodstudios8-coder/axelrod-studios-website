@@ -1,0 +1,17 @@
+@media (768px <= width < 1440px) {
+    .studio {
+        padding: 56px 40px;
+    }
+
+    h1 {
+        font-size: var(--size-h2);
+    }
+
+    .studio > div:nth-child(3) {
+        font-size: var(--size-body-large);
+    }
+
+    .studio > div:nth-child(4) {
+        font-size: var(--size-body-large);
+    }
+}

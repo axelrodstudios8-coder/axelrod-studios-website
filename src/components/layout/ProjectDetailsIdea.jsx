@@ -1,4 +1,6 @@
 import './ProjectDetailsIdea.css'
+import './ProjectDetailsIdeaMobile.css'
+import './ProjectDetailsIdeaTab.css'
 
 function ProjectDetailsIdea({ caption, subtitle, cartTitleOne, cartTitleTwo, cartTitleThree, cardSubTitleOne, cardSubtitleTwo, cardSubtitleThree }) {
     

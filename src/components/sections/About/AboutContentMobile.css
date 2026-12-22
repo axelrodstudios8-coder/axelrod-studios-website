@@ -1,0 +1,22 @@
+@media (width < 768px) {
+    .aboutContent {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 24px;
+
+    }
+
+    .aboutContent > div:nth-child(1) {
+        width: 100%;
+        padding: 0;
+    }
+    
+    .aboutContent > div:nth-child(1) > div:nth-child(3) {
+        width: 100%;
+    }
+
+    .aboutContent > div:nth-child(2) {
+        padding: 40px 0 10px 0;
+    }
+}

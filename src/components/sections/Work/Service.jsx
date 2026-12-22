@@ -1,10 +1,14 @@
 import './Service.css'
+import './ServiceMobile.css'
+import './ServiceTab.css'
 import { useI18n } from '../../../i18n/I18nContext'
 import { useReveal } from '../../../hooks/useReveal'
+import useScreenSize from '../../../hooks/useScreenSize'
 
 function Service() {
     const {t} = useI18n()
     const { ref, isVisible } = useReveal()
+    const { isMobile, isTablet } = useScreenSize()
 
     return (
         <div ref={ref} id='serviceId' className={`service reveal ${isVisible ? 'is-visible' : ''}`}>
@@ -24,10 +28,11 @@ function Service() {
                     <div className='additionalSubtitle'>{t('serviceSection.servicesAdditionalTwo')}</div>
                 </div>
                 <div className="reveal-item" style={{ '--item-delay': '420ms' }}>
-                    <div className='section'></div>
+                   <div className='section'></div>
                     <div className='title'>{t('serviceSection.serviceThree')}</div>
                     <div className='subtitle'>{t('serviceSection.serviceThreeSubtitle')}</div>
                     <div className='additionalSubtitle'>{t('serviceSection.servicesAdditionalThree')}</div>
+                    {(!isMobile && !isTablet) && <div className='section'></div>}
                 </div>
             </div>
         </div>

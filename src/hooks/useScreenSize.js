@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react"
 
 const mobileQuery = "(width < 768px)"
-const tabletQuery = "(768px <= width < 1025px)"
+const tabletQuery = "(768px <= width < 1440px)"
 
 function useScreenSize() {
     const [screen, setScreenSize] = useState(() => getScreenSize())

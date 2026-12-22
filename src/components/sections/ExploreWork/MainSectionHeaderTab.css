@@ -1,0 +1,20 @@
+@media (768px <= width < 1440px) {
+    .mainSectionHeader {
+        align-items: flex-start;
+        padding-inline: 24px;
+        box-sizing: border-box;
+    }
+
+    .mainSectionHeader > div:first-child {
+        margin-left: 24px;
+    }
+    
+    .tab {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mainSectionHeader > div {
+        font-size: var(--size-h5);
+    }
+}

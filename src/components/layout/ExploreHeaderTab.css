@@ -1,0 +1,15 @@
+@media (768px <= width < 1440px) {
+    
+        .exploreHeader > div:nth-child(1) {
+            font-size: var(--size-h2);
+        }
+
+        .exploreHeader > div:nth-child(2) {
+            font-size: var(--size-h2);
+        }
+
+        .exploreHeader > div:nth-child(3) {
+            font-size: var(--size-body-large);
+        }
+
+}
