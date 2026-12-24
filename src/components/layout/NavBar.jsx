@@ -12,6 +12,22 @@ function NavBar() {
     const { ref, isVisible } = useReveal({ threshold: 0.05 })
     const { isMobile } = useScreenSize()
 
+    const scrollToSection = (sectionId) => {
+        navigate('/')
+
+        requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+                document.getElementById(sectionId)?.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                })
+            })
+        })
+    }
+
+    const goToWork = () => scrollToSection('workId')
+    const goToServices = () => scrollToSection('serviceId')
+
     return (
         <div ref={ref} className={`navBar reveal ${isVisible ? 'is-visible' : ''}`}>
             <div className="reveal-item" style={{ '--item-delay': '40ms' }}>
@@ -20,10 +36,10 @@ function NavBar() {
             {!isMobile && <div className="reveal-item" style={{ '--item-delay': '120ms' }}>
                 <ul>
                     <li>
-                        <a className="textNavigation" onClick={() => navigate('/project-details')}>{t('navBar.work')}</a>
+                        <a className="textNavigation" onClick={goToWork}>{t('navBar.work')}</a>
                     </li>
                     <li>
-                        <a className="textNavigation" onClick={() => navigate('/services-page')}>{t('navBar.services')}</a>
+                        <a className="textNavigation" onClick={goToServices}>{t('navBar.services')}</a>
                     </li>
                     <li>
                         <a className="textNavigation" onClick={() => navigate('/about-page')}>{t('navBar.about')}</a>
@@ -34,7 +50,7 @@ function NavBar() {
                 </ul>
             </div>}
             <div className="reveal-item" style={{ '--item-delay': '200ms' }}>
-                <Button text={t('navBar.letsTalk')} onClick={() => {}} />
+                <Button text={t('navBar.letsTalk')} onClick={() => navigate('/contact-page')} />
             </div>
         </div>
     )

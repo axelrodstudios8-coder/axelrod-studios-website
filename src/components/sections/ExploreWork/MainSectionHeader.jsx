@@ -16,33 +16,6 @@ function MainSectionHeader() {
                 <div className='underLine'></div>
             </div>
 
-            <div className='tab'>
-                <div>{t('workSection.tabTwo')}</div>
-                <div className='underLine'></div>
-            </div>
-
-            {/* {isCompact ? (
-                <div className='tab'>
-                    <div>{t('workSection.tabTwo')}</div>
-                    <div className='underLine'></div>
-                </div>
-            ) : (
-                <div>{t('workSection.tabTwo')}</div>
-            )} */}
-
-            <div className='tab'>
-                <div>{t('workSection.tabThree')}</div>
-                <div className='underLine'></div>
-            </div>
-
-            {/* {isCompact ? (
-                <div className='tab'>
-                    <div>{t('workSection.tabThree')}</div>
-                    <div className='underLine'></div>
-                </div>
-            ) : (
-                <div>{t('workSection.tabThree')}</div>
-            )} */}
         </div>
     )
 }
