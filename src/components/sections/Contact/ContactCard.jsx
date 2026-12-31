@@ -8,10 +8,10 @@ function ContactCard() {
         <div className='contactCard'>
             <div>{t('contactPage.directContact')}</div>
             <div>{t('contactPage.email')}</div>
-            <div>axelrodstudios8@gmail.com</div>
+            <div>business@axelrodstudios.com</div>
             <div className='border'></div>
             <div>{t('contactPage.whatsApp')}</div>
-            <div>+91 983140593</div>
+            <div>+91 9831405393</div>
         </div>
     )
 }
